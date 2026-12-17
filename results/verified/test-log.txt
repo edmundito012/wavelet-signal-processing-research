@@ -1,0 +1,13 @@
+test_denoising (test_experiments.SignalTests.test_denoising) ... ok
+test_dwt_roundtrip (test_experiments.SignalTests.test_dwt_roundtrip) ... ok
+test_fft_frequency (test_experiments.SignalTests.test_fft_frequency) ... ok
+test_normalization (test_experiments.SignalTests.test_normalization) ... ok
+test_peak_detection (test_experiments.SignalTests.test_peak_detection) ... ok
+test_peak_match_unique (test_experiments.SignalTests.test_peak_match_unique) ... ok
+test_rmse_prd (test_experiments.SignalTests.test_rmse_prd) ... ok
+test_snr (test_experiments.SignalTests.test_snr) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK

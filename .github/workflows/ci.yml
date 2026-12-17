@@ -1,0 +1,24 @@
+name: Reproducibility
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m experiments.ecg_tfg_main --dataset synthetic
+      - run: python -m experiments.fourier_wavelet_apps --app todas --image synthetic
+      - run: python -m experiments.check_results --dataset synthetic
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-experiments
+          path: results/generated/
