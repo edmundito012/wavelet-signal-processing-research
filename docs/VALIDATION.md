@@ -9,7 +9,8 @@ Environment: Linux, Python 3.12.16; NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8
 - Image experiment reproduced detail coefficient retention 0.104742 and RMSE 8.49492, equal to historical CSV at displayed precision.
 - Verified all five generated CSVs for each input mode against their stored baselines with numerical tolerances; timings excluded. This comparison checks regression reproducibility, not independent clinical validation.
 - Optional PhysioNet record-100 exploration and all optional conceptual figure scripts are separate from CI; no validation claimed unless stated in this file.
-- GitHub Actions workflow definitions added but not executed on GitHub.
+- GitHub Actions initial CI passed: [run 50181395193](https://github.com/edmundito012/wavelet-signal-processing-research/actions/runs/50181395193).
+- Manual external-data reproduction passed on 18 December 2026 in 57 seconds, producing the `scipy-aggregate-results` CSV artifact. See the [Actions history](https://github.com/edmundito012/wavelet-signal-processing-research/actions).
 
 To reproduce verification:
 ```bash
